@@ -1,5 +1,10 @@
 # ZamproBot
 
+`zampro-bot` holds the stable versions of ZamproBot selected for publication.
+Development takes place in the private `zampro-bot-devel` repository.
+Here, “stable” describes the role of this repository. ZamproBot is still
+in development.
+
 > **Development preview — version 0.1.0.** ZamproBot is intended for testing
 > and experimentation. It can contain bugs, unexpected behavior and incomplete
 > features; it is not yet a stable or complete release.
@@ -59,7 +64,7 @@ Replace the project path below with your own. The dedicated virtual environment
 is outside the project. Installing packages requires access to a package source.
 
 ```bash
-cd /path/to/project
+cd /path/to/zampro-bot
 python3 --version
 python3 -m venv "$HOME/.venvs/zamprobot"
 source "$HOME/.venvs/zamprobot/bin/activate"
